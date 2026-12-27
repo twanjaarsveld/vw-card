@@ -9,6 +9,7 @@ A separate Lovelace card adapted from [Tesla Card by Twan Jaarsveld](https://git
 - Model and color selection with live preview: ID.3, ID.4, ID.5, ID.7 and ID. Buzz; nine paint choices plus a custom color picker.
 - Visual charging/climate state. The card waits for confirmed VW Bridge state, without optimistic changes.
 - No doors, windows, trunk, current/amps or unsupported cabin temperature controls.
+<img width="1306" height="1591" alt="Screenshot_20261227_185858_Home Assistant" src="https://github.com/user-attachments/assets/b4a43136-781d-460e-81ae-49d3fccf03f1" />
 
 ## Install
 
