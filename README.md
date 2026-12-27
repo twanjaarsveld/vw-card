@@ -1,6 +1,6 @@
 # VW Bridge Card for Home Assistant — v1.1.0
 
-A separate Lovelace card adapted from [Tesla Card v1.9 by Twan Jaarsveld](https://github.com/twanjaarsveld/tesla-card), for [VW Bridge](https://github.com/twanjaarsveld/VWbridge).
+A separate Lovelace card adapted from [Tesla Card by Twan Jaarsveld](https://github.com/twanjaarsveld/tesla-card), for [VW Bridge](https://github.com/twanjaarsveld/VWbridge).
 
 - Battery percentage, range, charge limit and odometer.
 - Climate on/off; hold AC for the target temperature.
